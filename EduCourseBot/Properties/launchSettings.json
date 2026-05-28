@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EduCourseBot": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
